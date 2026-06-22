@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK体育 · 日常与感知</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f3ef;
+            font-family: 'Inter', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            color: #2c2c2c;
+        }
+
+        /* 深色头图 */
+        .hero {
+            background: #0f172a;
+            padding: 5rem 1.5rem 4rem;
+            text-align: center;
+            border-bottom: 4px solid #f59e0b;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 350;
+            letter-spacing: 0.06em;
+            color: #e2e8f0;
+            max-width: 780px;
+            margin: 0 auto 1.2rem;
+            line-height: 1.3;
+        }
+
+        .hero .sub {
+            color: #94a3b8;
+            font-size: 1rem;
+            letter-spacing: 0.04em;
+            border-top: 1px solid #334155;
+            display: inline-block;
+            padding-top: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        /* 正文区域 */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 1.8rem 4rem;
+            background: #faf9f7;
+        }
+
+        .content p {
+            margin-bottom: 1.8rem;
+            font-size: 1.04rem;
+        }
+
+        .intro {
+            font-size: 1.12rem;
+            color: #1e293b;
+            border-left: 3px solid #f59e0b;
+            padding-left: 1.2rem;
+            margin-bottom: 2.2rem;
+        }
+
+        .content a {
+            color: #b45309;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s, color 0.2s;
+            font-weight: 450;
+        }
+
+        .content a:hover {
+            border-bottom-color: #b45309;
+            color: #92400e;
+        }
+
+        blockquote {
+            background: #f1eee9;
+            border-left: 5px solid #d97706;
+            margin: 2rem 0;
+            padding: 1.5rem 1.8rem;
+            font-style: normal;
+            color: #3f3f3f;
+            border-radius: 0 6px 6px 0;
+            font-size: 1.02rem;
+        }
+
+        blockquote strong {
+            display: block;
+            margin-top: 0.6rem;
+            font-weight: 500;
+            color: #78350f;
+            font-style: normal;
+        }
+
+        .highlight-box {
+            background: #fff7ed;
+            border-radius: 12px;
+            padding: 1.8rem 2rem;
+            margin: 2.5rem 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .highlight-box h3 {
+            font-weight: 500;
+            font-size: 1.2rem;
+            letter-spacing: 0.02em;
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+
+        .highlight-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .highlight-box li {
+            padding: 0.6rem 0;
+            border-bottom: 1px dashed #eaddcf;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+        }
+
+        .highlight-box li:last-child {
+            border-bottom: none;
+        }
+
+        .highlight-box li::before {
+            content: "—";
+            color: #d97706;
+            font-weight: 300;
+            display: inline-block;
+            width: 1.2rem;
+        }
+
+        .faq-note {
+            margin-top: 3rem;
+            padding: 1.5rem 0;
+            border-top: 1px solid #e2dcd3;
+        }
+
+        .faq-note summary {
+            font-weight: 500;
+            cursor: pointer;
+            color: #3f3f3f;
+            padding: 0.4rem 0;
+        }
+
+        .faq-note details {
+            margin-bottom: 0.8rem;
+        }
+
+        .faq-note details p {
+            margin: 0.6rem 0 0.2rem 1.2rem;
+            font-size: 0.97rem;
+            color: #5a5a5a;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 2.8rem;
+            font-size: 0.95rem;
+            color: #7a7a7a;
+            border-top: 1px solid #e2dcd3;
+            padding-top: 2rem;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+            .content {
+                padding: 2rem 1.2rem 3rem;
+            }
+            .highlight-box {
+                padding: 1.2rem;
+            }
+            blockquote {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>日常节奏里的运动叙事</h1>
+    <div class="sub">—— 从一种关注开始</div>
+</div>
+
+<div class="content">
+    <p class="intro">
+        我们谈论体育，往往不止于比分和纪录。更多时候，它是一种时间刻度，一种穿插在作息之间的自我对话。跑步时耳机里的第三首歌，周末清晨球场上的水汽，深夜翻看赛程的安静习惯——这些片段构成了一种松散却持续的关联。
+    </p>
+
+    <p>
+        过去几个月我一直在想，为什么有些平台能让人反复打开，而另一些则很快被遗忘。后来发现，答案往往不在功能多寡，而在于是否能提供一个不被打扰的入口，让人按自己的节奏去接触信息。<a href="https://sports2-mk.com">MK体育</a>给我的感觉接近于一个安静的资讯房间——没有过度推送，没有刺眼弹窗，你可以自己决定什么时候进来，翻翻最新的动态，或者只是看看熟悉的联赛积分。
+    </p>
+
+    <p>
+        这听起来或许不算什么革命性体验，但对于那些把体育当作背景音的人来说，这种克制恰恰是难得的。页面加载速度、内容排列的逻辑、标题与摘要的分寸，这些细节共同构成了一种阅读的呼吸感。用得久了，甚至会忘记它是个网站，更像一个常去的角落。
+    </p>
+
+    <blockquote>
+        “人们真正需要的不是更多的信息，而是更少、更干净的界面，以及不被算法追赶的自由。”
+        <strong>—— 某次深夜阅读时的笔记</strong>
+    </blockquote>
+
+    <p>
+        当然，每个人打开一个体育站点的动机都不太一样。有人为了查明早的赛事时间，有人只想看看赛后评论区的调侃，也有人单纯需要一点白噪音般的数据流。关键在于，这个空间是否允许这些不同的使用方式并存，而不强行定义你应该怎么用。
+    </p>
+
+    <div class="highlight-box">
+        <h3>几个时常出现的场景</h3>
+        <ul>
+            <li>周末早晨，泡杯茶，从英超战报开始慢慢往下滑，不在意时效，只看标题合不合胃口</li>
+            <li>工作间隙打开，扫一眼转会传闻，不需要登录、不需要关注任何人</li>
+            <li>深夜复盘比赛录像时，顺手打开页面对照数据，页面干净到不会分散注意力</li>
+            <li>偶尔点进冷门项目专栏，发现一篇写得认真的分析，像在图书馆翻到一本冷门书</li>
+        </ul>
+    </div>
+
+    <p>
+        我并不是说 <a href="https://sports2-mk.com">MK体育</a> 是一个多么颠覆性的产品——它大概也不打算成为那样。它更像一条你走了很多次的小路，熟悉到可以闭着眼走，但每次还是会发现路边新开了一朵花。那些小变化可能是某个板块的微调，或者是文章里冒出一个新的作者视角。变化不大，但你知道有人在打理。
+    </p>
+
+    <p>
+        前几天看到有人问，什么样的运动资讯站值得每天打开。底下有人回答：不累的。我觉得这个描述很准。所谓不累，就是不用学习它的规则，不用适应它的脾气，打开即用，用完就走。这种轻量感，在如今每个App都试图占据你注意力的环境里，反而成了一种奢侈。
+    </p>
+
+    <div class="faq-note">
+        <details>
+            <summary>关于内容广度的一点观察</summary>
+            <p>足球、篮球依然是主干，但偶尔你会发现手球、斯诺克或者极限运动的短讯。覆盖面不算夸张，但足够让一个泛体育迷觉得有东西可读。</p>
+        </details>
+        <details>
+            <summary>移动端浏览体验如何</summary>
+            <p>适配做得比较自然，没有常见的横屏强迫症。字体大小在手机上看也舒服，不需要双指缩放。</p>
+        </details>
+        <details>
+            <summary>更新频率与原创性</summary>
+            <p>不是那种每分钟刷新的资讯流，更接近每日更新的节奏。部分内容带有编译或整合性质，但选材有自己的偏向，不是无脑搬运。</p>
+        </details>
+    </div>
+
+    <div class="signature">
+        2025 · 一个习惯性打开体育页面的用户
+    </div>
+</div>
+
+</body>
+</html>
